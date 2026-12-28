@@ -3,7 +3,6 @@
     "subTitle":"Blog description",
     "avatarUrl":"https://avatars.githubusercontent.com/u/373006928?v=4&size=64",
     "GMEEK_VERSION":"last",
-    "allHead": "<link rel='stylesheet' href='/static/custom.css'><script src='/static/effects.js'></script>",
-    "indexStyle": "body{background-image:url('/static/background.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:fixed;}",
-    "style": "body{background-image:url('/static/background.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:fixed;}"
+    "indexStyle": "<style>body{background-image:url('/static/background.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:fixed;}</style>",
+    "style": "<style>body{background-image:url('/static/background.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:fixed;}</style>"
 }
